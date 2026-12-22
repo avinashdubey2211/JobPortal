@@ -115,7 +115,7 @@ const Candidates = () => {
           </p>
         </div>
 
-        <button className="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
+        <button className="flex items-center justify-center gap-2 rounded-xl bg-linear-to-r from-blue-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
           <FiUserPlus size={18} />
           Add Candidate
         </button>
@@ -185,7 +185,7 @@ const Candidates = () => {
 
         {/* Table */}
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[850px] text-left">
+          <table className="w-full min-w-212.5 text-left">
             <thead>
               <tr className="border-b border-slate-100 text-xs uppercase tracking-wider text-slate-400">
                 <th className="pb-4">Candidate</th>

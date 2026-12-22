@@ -113,7 +113,7 @@ const Analytics = () => {
             <option>30 Days</option>
           </select>
 
-          <button className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
+          <button className="flex items-center gap-2 rounded-xl bg-linear-to-r from-blue-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
             <FiDownload size={17} />
             Export Report
           </button>

@@ -376,16 +376,36 @@ const Header = ({ onMenuClick }) => {
                   <p className="text-xs text-gray-500">admin@gmail.com</p>
                 </div>
 
-                <button
+                {/* <button
                   onClick={() => setProfileOpen(false)}
+                  className="flex w-full items-center gap-3 px-4 py-3 text-sm hover:bg-indigo-50 hover:text-indigo-600"
+                >
+                  <FiUser size={17} />
+                  My Profile
+                </button> */}
+                <button
+                  onClick={() => {
+                    setProfileOpen(false);
+                    navigate("/profile");
+                  }}
                   className="flex w-full items-center gap-3 px-4 py-3 text-sm hover:bg-indigo-50 hover:text-indigo-600"
                 >
                   <FiUser size={17} />
                   My Profile
                 </button>
 
-                <button
+                {/* <button
                   onClick={() => setProfileOpen(false)}
+                  className="flex w-full items-center gap-3 px-4 py-3 text-sm hover:bg-indigo-50 hover:text-indigo-600"
+                >
+                  <FiSettings size={17} />
+                  Settings
+                </button> */}
+                <button
+                  onClick={() => {
+                    setProfileOpen(false);
+                    navigate("/settings");
+                  }}
                   className="flex w-full items-center gap-3 px-4 py-3 text-sm hover:bg-indigo-50 hover:text-indigo-600"
                 >
                   <FiSettings size={17} />

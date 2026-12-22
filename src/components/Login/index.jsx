@@ -170,7 +170,7 @@ const Login = () => {
         <div className="w-full max-w-md space-y-8">
           {/* Logo / Brand */}
           <div className="flex items-center gap-2 mb-4">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-blue-500 to-purple-600 shadow-lg shadow-purple-500/20">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-tr from-blue-500 to-purple-600 shadow-lg shadow-purple-500/20">
               <svg
                 className="h-5 w-5 text-white"
                 fill="none"
@@ -185,14 +185,14 @@ const Login = () => {
                 />
               </svg>
             </div>
-            <span className="text-xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">
+            <span className="text-xl font-bold tracking-wider text-transparent bg-clip-text bg-linear-to-r from-blue-400 to-purple-400">
               JOBPORTAL
             </span>
           </div>
 
           {/* Header */}
           <div>
-            <h1 className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-4xl font-extrabold tracking-tight text-transparent">
+            <h1 className="bg-linear-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-4xl font-extrabold tracking-tight text-transparent">
               Welcome Back
             </h1>
             <p className="mt-2 text-sm text-gray-400">Login to your account</p>
@@ -280,7 +280,7 @@ const Login = () => {
             {/* Login Button */}
             <button
               type="submit"
-              className="mt-4 h-12 w-full rounded-xl bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 font-semibold text-white shadow-lg shadow-purple-500/25 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-pink-500/30 active:scale-[0.98]"
+              className="mt-4 h-12 w-full rounded-xl bg-linear-to-r from-blue-600 via-purple-600 to-pink-600 font-semibold text-white shadow-lg shadow-purple-500/25 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-pink-500/30 active:scale-[0.98]"
             >
               Login
             </button>
@@ -301,7 +301,7 @@ const Login = () => {
           className="h-full w-full object-cover"
         />
         {/* Subtle dark overlay for premium feel */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0B0F19]/60 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-r from-[#0B0F19]/60 via-transparent to-transparent" />
       </div>
     </div>
   );

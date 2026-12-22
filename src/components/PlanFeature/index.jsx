@@ -207,7 +207,7 @@ const PlanFeature = () => {
 
         <button
           onClick={openAddModal}
-          className="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5"
+          className="flex items-center justify-center gap-2 rounded-xl bg-linear-to-r from-blue-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:-translate-y-0.5"
         >
           <FiPlus size={18} />
           Add New Plan
@@ -255,7 +255,7 @@ const PlanFeature = () => {
               className="relative flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
             >
               {plan.name === "Premium" && (
-                <span className="absolute -top-3 right-4 flex items-center gap-1 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 px-3 py-1 text-xs font-semibold text-white">
+                <span className="absolute -top-3 right-4 flex items-center gap-1 rounded-full bg-linear-to-r from-blue-600 to-indigo-600 px-3 py-1 text-xs font-semibold text-white">
                   <FiStar size={12} />
                   Popular
                 </span>
@@ -357,7 +357,7 @@ const PlanFeature = () => {
 
       {/* Add / Edit Modal */}
       {showModal && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center overflow-y-auto bg-slate-950/60 p-4 backdrop-blur-sm">
+        <div className="fixed inset-0 z-100 flex items-center justify-center overflow-y-auto bg-slate-950/60 p-4 backdrop-blur-sm">
           <div className="my-auto w-full max-w-lg rounded-2xl bg-white p-6 shadow-2xl">
             <div className="mb-6 flex items-center justify-between">
               <div>
@@ -470,7 +470,7 @@ const PlanFeature = () => {
 
                 <button
                   type="submit"
-                  className="flex-1 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 py-3 text-sm font-semibold text-white shadow-lg hover:shadow-blue-500/30"
+                  className="flex-1 rounded-xl bg-linear-to-r from-blue-600 to-indigo-600 py-3 text-sm font-semibold text-white shadow-lg hover:shadow-blue-500/30"
                 >
                   {editingPlan ? "Update Plan" : "Create Plan"}
                 </button>
